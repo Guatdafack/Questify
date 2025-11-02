@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Questify — Daily social English quests powered by AI</title>
+  <meta name="description" content="Questify convierte tu práctica de inglés en misiones diarias de 10 minutos, sociales y guiadas por IA. Habla, juega y progresa en comunidad.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .blob {
+      background: radial-gradient(30% 40% at 20% 20%, rgba(99,102,241,.25), transparent 60%),
+                  radial-gradient(30% 40% at 80% 10%, rgba(16,185,129,.2), transparent 60%),
+                  radial-gradient(35% 45% at 50% 90%, rgba(236,72,153,.18), transparent 60%);
+    }
+    .glass { backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  </style>
+</head>
+<body class="antialiased bg-slate-50 text-slate-900">
+  <!-- NAV -->
+  <header class="sticky top-0 z-40 bg-white/80 glass border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-600 text-white font-bold">Q</span>
+        <span class="font-semibold tracking-tight">Questify</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#features" class="hover:text-indigo-600">Características</a>
+        <a href="#como-funciona" class="hover:text-indigo-600">Cómo funciona</a>
+        <a href="#galeria" class="hover:text-indigo-600">Galería</a>
+        <a href="#contacto" class="inline-flex items-center rounded-md bg-indigo-600 px-3 py-2 font-medium text-white hover:bg-indigo-700 transition">Únete gratis</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="top" class="relative overflow-hidden">
+    <div class="absolute inset-0 blob"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="relative grid lg:grid-cols-2 gap-10 py-16 sm:py-20 lg:py-28">
+        <div class="z-10">
+          <span class="inline-flex items-center gap-2 rounded-full border border-indigo-200 bg-white/70 px-3 py-1 text-xs text-indigo-700">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2Zm1 15h-2v-2h2Zm0-4h-2V7h2Z"/></svg>
+            Daily 10-minute quests
+          </span>
+          <h1 class="mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight">
+            Habla inglés <span class="text-indigo-600">cada día</span> en misiones de 10 minutos
+          </h1>
+          <p class="mt-5 text-lg text-slate-600">
+            Questify transforma tu práctica en retos cortos, sociales y guiados por IA. Conecta con tu grupo, conversa en escenarios reales y convierte la constancia en confianza.
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <a href="#contacto" class="inline-flex items-center justify-center rounded-md bg-indigo-600 px-5 py-3 text-white font-medium hover:bg-indigo-700 transition">
+              Empezar ahora — ¡Gratis!
+            </a>
+            <a href="#como-funciona" class="inline-flex items-center justify-center rounded-md border border-slate-300 bg-white px-5 py-3 font-medium text-slate-700 hover:bg-slate-50 transition">
+              Ver cómo funciona
+            </a>
+          </div>
+          <ul class="mt-6 grid grid-cols-2 gap-2 text-sm text-slate-600 max-w-md">
+            <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span> Social y colaborativo</li>
+            <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span> Guía por IA, no invasiva</li>
+            <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span> Gratis o freemium</li>
+            <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span> Apto móvil y escritorio</li>
+          </ul>
+        </div>
+        <!-- Visual -->
+        <div class="relative">
+          <div class="absolute -inset-6 -z-10 rounded-3xl bg-gradient-to-br from-indigo-100 via-pink-100 to-teal-100 blur-2xl opacity-70"></div>
+          <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-xl bg-white">
+            <img alt="Docente explicando en pizarra" class="w-full h-80 object-cover"
+                 src="profesor-de-vista-lateral-explicando-en-la-pizarra.jpg">
+            <div class="p-5 sm:p-6">
+              <h3 class="font-semibold text-lg">“Order a coffee” Quest</h3>
+              <p class="mt-1 text-slate-600 text-sm">Ejercicios reales, guía por IA y feedback amable. 10 minutos, a tu ritmo.</p>
+              <div class="mt-4 flex items-center gap-2">
+                <span class="inline-flex items-center gap-1 rounded-md bg-slate-100 px-2 py-1 text-xs">A2-B2</span>
+                <span class="inline-flex items-center gap-1 rounded-md bg-slate-100 px-2 py-1 text-xs">Voice / Text</span>
+                <span class="inline-flex items-center gap-1 rounded-md bg-slate-100 px-2 py-1 text-xs">3–5 personas</span>
+              </div>
+            </div>
+          </div>
+          <!-- Mini mosaic -->
+          <div class="grid grid-cols-3 gap-3 mt-4">
+            <img class="rounded-xl h-24 w-full object-cover border border-slate-200"
+                 src="folleto-de-lectura-familiar-de-tiro-completo.jpg" alt="Grupo con folleto">
+            <img class="rounded-xl h-24 w-full object-cover border border-slate-200"
+                 src="turistas-con-tableta-digital-en-la-calle.jpg" alt="Turistas con tableta">
+            <img class="rounded-xl h-24 w-full object-cover border border-slate-200"
+                 src="grupo-de-personas-alegres-con-documentos.jpg" alt="Personas alegres con documentos">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Qué hace especial a Questify</h2>
+        <p class="mt-3 text-slate-600">Misiones cortas, comunidad real y una IA que facilita sin quitarte la voz.</p>
+      </div>
+      <div class="mt-12 grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="h-10 w-10 rounded-lg bg-indigo-600 text-white grid place-content-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M11 2v9H2v2h9v9h2v-9h9v-2h-9V2z"/></svg>
+          </div>
+          <h3 class="font-semibold">10 minutos al día</h3>
+          <p class="mt-2 text-sm text-slate-600">Formato breve que elimina excusas y crea hábito de conversación.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="h-10 w-10 rounded-lg bg-emerald-600 text-white grid place-content-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M11.99 2a10 10 0 1 0 10.01 10A10.012 10.012 0 0 0 11.99 2Zm-1 15-5-5 1.41-1.41L11 13.17l6.59-6.58L19 8Z"/></svg>
+          </div>
+          <h3 class="font-semibold">Social y divertido</h3>
+          <p class="mt-2 text-sm text-slate-600">Pequeños grupos con retos cooperativos y logros compartidos.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="h-10 w-10 rounded-lg bg-pink-600 text-white grid place-content-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4S14.21 4 12 4 8 5.79 8 8s1.79 4 4 4Zm0 2c-3.33 0-10 1.67-10 5v1h20v-1c0-3.33-6.67-5-10-5Z"/></svg>
+          </div>
+          <h3 class="font-semibold">IA que acompaña</h3>
+          <p class="mt-2 text-sm text-slate-600">Moderación amable, vocabulario útil y resumen de cada misión.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="como-funciona" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Cómo funciona</h2>
+          <ol class="mt-6 space-y-5 text-slate-700">
+            <li class="flex items-start gap-3">
+              <span class="mt-1 inline-flex h-7 w-7 items-center justify-center rounded-full bg-indigo-600 text-white text-sm font-bold">1</span>
+              <div><span class="font-semibold">Únete y elige tu nivel.</span> Te emparejamos con un grupo (3–5 personas) con horarios y nivel similares.</div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-1 inline-flex h-7 w-7 items-center justify-center rounded-full bg-indigo-600 text-white text-sm font-bold">2</span>
+              <div><span class="font-semibold">Recibe una Quest diaria de 10’.</span> Un escenario real (café, aeropuerto, entrevista…).</div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-1 inline-flex h-7 w-7 items-center justify-center rounded-full bg-indigo-600 text-white text-sm font-bold">3</span>
+              <div><span class="font-semibold">Habla y colabora.</span> La IA facilita turnos, sugiere frases y mantiene el ritmo.</div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="mt-1 inline-flex h-7 w-7 items-center justify-center rounded-full bg-indigo-600 text-white text-sm font-bold">4</span>
+              <div><span class="font-semibold">Recibe feedback y guarda expresiones.</span> Pequeños consejos, grandes avances.</div>
+            </li>
+          </ol>
+          <div class="mt-8">
+            <a href="#contacto" class="inline-flex items-center rounded-md bg-indigo-600 px-5 py-3 text-white font-medium hover:bg-indigo-700 transition">Quiero mis 10’ de hoy</a>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-xl">
+          <img class="w-full h-96 object-cover"
+               alt="Estudiantes conversando al aire libre"
+               src="estudiantes-posicion-afuera-hablar.jpg">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="galeria" class="py-16 sm:py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Momentos Questify</h2>
+        <p class="mt-3 text-slate-600">Escenarios reales que convierten práctica en confianza.</p>
+      </div>
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="group block rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-white">
+          <img class="h-52 w-full object-cover group-hover:scale-[1.02] transition"
+               src="libro-de-ingles-descansando-sobre-la-mesa-del-espacio-de-trabajo.jpg"
+               alt="Libro de inglés en mesa">
+          <div class="p-4">
+            <h3 class="font-semibold">Vocab & Phrases</h3>
+            <p class="text-sm text-slate-600">Expresiones listas para usar.</p>
+          </div>
+        </div>
+        <div class="group block rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-white">
+          <img class="h-52 w-full object-cover group-hover:scale-[1.02] transition"
+               src="turistas-con-tableta-digital-en-la-calle.jpg"
+               alt="Turistas practicando">
+          <div class="p-4">
+            <h3 class="font-semibold">Travel Talk</h3>
+            <p class="text-sm text-slate-600">Situaciones de viaje reales.</p>
+          </div>
+        </div>
+        <div class="group block rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-white">
+          <img class="h-52 w-full object-cover group-hover:scale-[1.02] transition"
+               src="grupo-de-personas-alegres-con-documentos.jpg"
+               alt="Equipo colaborando">
+          <div class="p-4">
+            <h3 class="font-semibold">Work Chats</h3>
+            <p class="text-sm text-slate-600">Reuniones, entrevistas y más.</p>
+          </div>
+        </div>
+      </div>
+      <p class="mt-6 text-xs text-slate-500 text-center">Imágenes locales proporcionadas por el usuario para la Landing Page de Questify.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contacto" class="py-16 sm:py-20">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-10 shadow-xl relative overflow-hidden">
+        <div class="absolute -top-20 -right-20 h-56 w-56 rounded-full bg-indigo-100 opacity-60 blur-2xl"></div>
+        <div class="absolute -bottom-24 -left-16 h-64 w-64 rounded-full bg-pink-100 opacity-60 blur-2xl"></div>
+
+        <div class="grid lg:grid-cols-2 gap-10">
+          <div>
+            <h2 class="text-3xl font-extrabold tracking-tight">Únete a Questify</h2>
+            <p class="mt-3 text-slate-600">Completa el formulario y recibe tu grupo y misiones de 10 minutos. Si prefieres, escríbenos a <a class="text-indigo-600 underline" href="mailto:test@test.com">test@test.com</a>.</p>
+
+            <ul class="mt-6 space-y-3 text-sm text-slate-700">
+              <li class="flex items-start gap-3">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-emerald-600 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M21 7L9 19l-5.5-5.5L5 12l4 4L19.5 5.5z"/></svg>
+                Misiones diarias A2–C1
+              </li>
+              <li class="flex items-start gap-3">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-emerald-600 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M21 7L9 19l-5.5-5.5L5 12l4 4L19.5 5.5z"/></svg>
+                Grupos pequeños (3–5 personas)
+              </li>
+              <li class="flex items-start gap-3">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-emerald-600 mt-0.5" viewBox="0 0 24 24" fill="currentColor"><path d="M21 7L9 19l-5.5-5.5L5 12l4 4L19.5 5.5z"/></svg>
+                Guía por IA y feedback amable
+              </li>
+            </ul>
+          </div>
+
+          <!-- Formulario -->
+          <div>
+            <form id="contactForm" class="space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-sm font-medium text-slate-700">Nombre</label>
+                  <input type="text" name="name" required placeholder="Tu nombre"
+                         class="mt-1 w-full rounded-lg border-slate-300 focus:border-indigo-500 focus:ring-indigo-500">
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-slate-700">Email</label>
+                  <input type="email" name="email" required placeholder="tu@email.com"
+                         class="mt-1 w-full rounded-lg border-slate-300 focus:border-indigo-500 focus:ring-indigo-500">
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-sm font-medium text-slate-700">País / Zona horaria</label>
+                  <input type="text" name="country" placeholder="España (Europe/Madrid)"
+                         class="mt-1 w-full rounded-lg border-slate-300 focus:border-indigo-500 focus:ring-indigo-500">
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-slate-700">Nivel de inglés</label>
+                  <select name="level" required class="mt-1 w-full rounded-lg border-slate-300 focus:border-indigo-500 focus:ring-indigo-500">
+                    <option value="">Selecciona tu nivel</option>
+                    <option>A1</option><option>A2</option><option>B1</option><option>B2</option>
+                    <option>C1</option><option>C2</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-sm font-medium text-slate-700">Disponibilidad (días y hora aproximada)</label>
+                <input type="text" name="availability" placeholder="Lunes-Viernes, 19:00–21:00"
+                       class="mt-1 w-full rounded-lg border-slate-300 focus:border-indigo-500 focus:ring-indigo-500">
+              </div>
+
+              <div>
+                <label class="block text-sm font-medium text-slate-700">Objetivo principal</label>
+                <textarea name="goal" rows="4" placeholder="Quiero ganar fluidez para entrevistas / atender clientes / viajar…"
+                          class="mt-1 w-full rounded-lg border-slate-300 focus:border-indigo-500 focus:ring-indigo-500"></textarea>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <input id="consent" type="checkbox" required class="mt-1 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500">
+                <label for="consent" class="text-sm text-slate-700">Acepto ser contactado/a por Questify y recibir información sobre el piloto.</label>
+              </div>
+
+              <input type="hidden" name="source" value="Questify Landing v1" />
+              <div class="pt-2">
+                <button id="submitBtn" type="submit"
+                        class="inline-flex items-center gap-2 rounded-md bg-indigo-600 px-5 py-3 text-white font-medium hover:bg-indigo-700 transition disabled:opacity-60 disabled:cursor-not-allowed">
+                  <svg id="spinner" class="hidden h-5 w-5 animate-spin" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+                  </svg>
+                  Enviar solicitud
+                </button>
+                <p id="formMsg" class="mt-3 text-sm"></p>
+              </div>
+            </form>
+
+            <p class="mt-4 text-xs text-slate-500">
+              Si el envío falla, abriremos tu cliente de correo con los datos para que puedas escribirnos a
+              <a href="mailto:test@test.com" class="text-indigo-600 underline">test@test.com</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="flex items-center gap-2">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-600 text-white font-bold">Q</span>
+          <div>
+            <p class="font-semibold">Questify</p>
+            <p class="text-xs text-slate-500">Daily social English quests powered by AI.</p>
+          </div>
+        </div>
+        <div class="text-sm text-slate-600">
+          Contacto: <a class="text-indigo-600 underline" href="mailto:test@test.com">test@test.com</a>
+        </div>
+      </div>
+      <p class="mt-6 text-xs text-slate-400">© <span id="year"></span> Questify. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script>
+    // ======== ENDPOINT DEL FORMULARIO (ajusta cuando lo tengas) ========
+    const ENDPOINT_URL = "https://example.com/api/contact"; // <-- REEMPLAZA AQUÍ
+
+    const form = document.getElementById('contactForm');
+    const btn = document.getElementById('submitBtn');
+    const spinner = document.getElementById('spinner');
+    const formMsg = document.getElementById('formMsg');
+    const supportEmail = "test@test.com";
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function toJSON(formEl) {
+      const data = new FormData(formEl);
+      const obj = {};
+      data.forEach((v, k) => obj[k] = v);
+      return obj;
+    }
+
+    function mailtoFallback(payload) {
+      const subject = encodeURIComponent("Questify — Nueva solicitud");
+      const bodyLines = Object.entries(payload).map(([k,v]) => `${k}: ${v}`);
+      const body = encodeURIComponent(bodyLines.join("\n"));
+      window.location.href = `mailto:${supportEmail}?subject=${subject}&body=${body}`;
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      formMsg.textContent = "";
+      btn.disabled = true;
+      spinner.classList.remove('hidden');
+
+      const payload = toJSON(form);
+
+      try {
+        if (!ENDPOINT_URL || ENDPOINT_URL.includes("example.com")) {
+          throw new Error("Endpoint no configurado.");
+        }
+
+        const res = await fetch(ENDPOINT_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+
+        if (!res.ok) throw new Error("Error en el servidor");
+
+        form.reset();
+        formMsg.className = "mt-3 text-sm text-emerald-700";
+        formMsg.textContent = "¡Gracias! Hemos recibido tu solicitud. Te contactaremos muy pronto.";
+      } catch (err) {
+        console.warn("Fallo en POST, usando mailto():", err?.message || err);
+        formMsg.className = "mt-3 text-sm text-amber-700";
+        formMsg.textContent = "No se pudo enviar al servidor. Abriendo tu correo para enviar los datos…";
+        setTimeout(() => mailtoFallback(payload), 600);
+      } finally {
+        btn.disabled = false;
+        spinner.classList.add('hidden');
+      }
+    });
+  </script>
+</body>
+</html>
